@@ -3,7 +3,7 @@ Welcome to my Profile
 
 Caution : Not a Developer , Better at breaking security , If I develop something I do it cause it helps me break and hide things from security
 
-Windows Offensive Security Researcher | Fuzzing | AV Evasion | CTF Player | SDR Exploitation | Malware Analysis | Vulnerability Researcher
+Windows Offensive Security Researcher | Fuzzing | AV Evasion | Red Team Operations | Malware Analysis | Vulnerability Researcher
 
 - 🏆 Smart India Hackathon 2024 Winner - Fuzzing Windows Application ( PDF Reader )
 - 🏆 Smart India Hackathon 2025 Winner - Web VAPT Automation 
