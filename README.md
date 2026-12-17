@@ -6,9 +6,10 @@ Caution : Not a Developer , Better at breaking security , If I develop something
 Windows Offensive Security Researcher | Fuzzing | AV Evasion | CTF Player | SDR Exploitation | Malware Analysis | Vulnerability Researcher
 
 - 🏆 Smart India Hackathon 2024 Winner - Fuzzing Windows Application ( PDF Reader )
-- 💼 Internship - Security Engineer Intern @ FourCore & Cybersecurity Research Intern @ CoE CNDS Labs , VJTI Mumbai
+- 🏆 Smart India Hackathon 2025 Winner - Web VAPT Automation 
+- 💼 Security Analyst
 - 🔭 I’m currently working on : Projects and Skills in Offsec
-- 👯 I’m looking to collaborate on : Windows Exploit Development, Fuzzing, Malware Analysis and Vulnerability Research ( not in web 🙏)
+- 👯 I’m looking to collaborate on : Windows Evasion, Fuzzing, Malware Analysis and Vulnerability Research ( Parsers ) 
 - 😄 Pronouns: He/Him 
 
 
